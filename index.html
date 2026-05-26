@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivamani | Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav id="navbar">
+    <span class="logo">Shivamani</span>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg"></div>
+  <div class="grid-lines"></div>
+  <div class="hero-content">
+    <div class="profile-wrap">
+      <div class="profile-ring"></div>
+      <div class="profile-inner">
+        <img src="profile.jpg" alt="Shivamani Kotagiri">
+      </div>
+    </div>
+    <h1 class="name">Hi, I'm Shivamani 👋</h1>
+    <div class="typing-wrap">
+      <span id="typingText"></span><span class="typing-cursor"></span>
+    </div>
+    <p class="hero-desc">Building smart solutions using <strong>AI</strong>, <strong>IoT</strong> &amp; <strong>Web Technologies</strong></p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+      <a href="resume.pdf" download class="btn-outline"><i class="fas fa-download"></i> Download Resume</a>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="reveal">
+    <span class="section-label">Who I am</span>
+    <h2 class="section-title">About Me</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal reveal-delay-1">
+      I'm an <strong>ECE student</strong> passionate about developing innovative tech solutions.
+      Skilled in <strong>AI/ML</strong>, <strong>IoT</strong>, and <strong>Web Development</strong>
+      with hands-on project experience across multiple domains.
+      <br><br>
+      I love turning complex problems into elegant, smart solutions — bridging hardware and software to build things that actually matter.
+    </div>
+    <div class="about-stats reveal reveal-delay-2">
+      <div class="stat-box">
+        <div class="stat-num">3+</div>
+        <div class="stat-lbl">Projects Built</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">6+</div>
+        <div class="stat-lbl">Skills Mastered</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">AI</div>
+        <div class="stat-lbl">Focus Area</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">IoT</div>
+        <div class="stat-lbl">Specialty</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <span class="section-label">What I know</span>
+    <h2 class="section-title">Skills</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal reveal-delay-1" data-level="0.9">
+      <span class="skill-icon">🌐</span>
+      <div class="skill-name">HTML</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+    <div class="skill-card reveal reveal-delay-2" data-level="0.85">
+      <span class="skill-icon">🎨</span>
+      <div class="skill-name">CSS</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+    <div class="skill-card reveal reveal-delay-3" data-level="0.75">
+      <span class="skill-icon">⚡</span>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+    <div class="skill-card reveal reveal-delay-1" data-level="0.8">
+      <span class="skill-icon">🐍</span>
+      <div class="skill-name">Python</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+    <div class="skill-card reveal reveal-delay-2" data-level="0.7">
+      <span class="skill-icon">📡</span>
+      <div class="skill-name">IoT</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+    <div class="skill-card reveal reveal-delay-3" data-level="0.65">
+      <span class="skill-icon">✏️</span>
+      <div class="skill-name">AutoCAD</div>
+      <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-section">
+  <div class="reveal">
+    <span class="section-label">What I've built</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card reveal reveal-delay-1">
+      <div class="project-icon">🚗</div>
+      <div class="project-title">Drunk &amp; Drive Detection</div>
+      <p class="project-desc">Smart system to detect alcohol levels and prevent accidents using sensors and real-time alerts.</p>
+      <span class="project-tag">IoT</span>
+      <span class="project-tag">Sensors</span>
+      <br>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card reveal reveal-delay-2">
+      <div class="project-icon">💊</div>
+      <div class="project-title">Medicine Dispenser</div>
+      <p class="project-desc">IoT-based real-time medicine monitoring and automated dispensing system for patients.</p>
+      <span class="project-tag">IoT</span>
+      <span class="project-tag">Automation</span>
+      <br>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card reveal reveal-delay-3">
+      <div class="project-icon">🤖</div>
+      <div class="project-title">EduScope AI</div>
+      <p class="project-desc">AI-based student performance prediction and analysis system using machine learning.</p>
+      <span class="project-tag">AI/ML</span>
+      <span class="project-tag">Python</span>
+      <br>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="reveal">
+    <span class="section-label">Let's talk</span>
+    <h2 class="section-title">Contact</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-grid">
+    <div>
+      <div class="contact-info-item reveal reveal-delay-1">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-val">shiva.v16161@gmail.com</div>
+        </div>
+      </div>
+      <div class="contact-info-item reveal reveal-delay-2">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <div class="contact-label">Phone</div>
+          <div class="contact-val">+91 98854 XXXXX</div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-3" style="margin-top: 24px;">
+        <p class="socials-label">Find me on</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/shivamani-kotagiri-1380a426a" target="_blank" class="social-btn" title="LinkedIn">
+  <i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="https://github.com/Shivamani16" target="_blank" class="social-btn" title="GitHub">
+  <i class="fab fa-github"></i>
+</a>
+
+<a href="#" target="_blank" class="social-btn" title="Twitter">
+  <i class="fab fa-twitter"></i>
+</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-cta reveal reveal-delay-2">
+      <p class="cta-title">Open to work 🚀</p>
+      <p class="cta-desc">I'm currently looking for internships and project collaborations in AI, IoT, and Web Development. Let's build something great together.</p>
+      <a href="mailto:yourmail@gmail.com" class="btn-primary btn-full">
+        <i class="fas fa-paper-plane"></i> Send a Message
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Shivamani</span>
+  <span class="footer-copy">© 2026 · Built with ❤️ &amp; Code</span>
+  <a href="#home" class="footer-top">Back to top <i class="fas fa-arrow-up"></i></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
